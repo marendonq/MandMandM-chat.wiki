@@ -243,7 +243,3 @@ Este documento resume las estructuras de datos definidas en `backend/app/infrast
 - `category: str`
 - `created_at: str`
 
-## Nota
-
-- El archivo `backend/app/infrastructure/schemas/messages.py` existe pero esta vacio.
-- Para los detalles exactos de ejemplos JSON y tipos serializados, puedes validar en `/docs`.
